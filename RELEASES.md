@@ -23,6 +23,7 @@ Offlink utilizes three progressive release tiers:
 
 | Version | Release Date | Channel | Git Tag | Target SDK | Min SDK | SHA-256 Checksum (APK) | Release Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **v0.1.0-alpha.9** | 2026-12-17 | Alpha | [`v0.1.0-alpha.9`](https://github.com/Omkar-git-hub/offlink-releases/releases/tag/v0.1.0-alpha.9) | API 36 | API 24 | `4466655d623e...` | [Notes](CHANGELOG.md#010-alpha9) |
 | **v0.1.0-alpha.8** | 2026-12-09 | Alpha | [`v0.1.0-alpha.8`](https://github.com/Omkar-git-hub/offlink-releases/releases/tag/v0.1.0-alpha.8) | API 36 | API 24 | `d9a355ef42da...` | [Notes](CHANGELOG.md#010-alpha8) |
 | **v0.1.0-alpha.7** | 2026-11-29 | Alpha | [`v0.1.0-alpha.7`](https://github.com/Omkar-git-hub/offlink-releases/releases/tag/v0.1.0-alpha.7) | API 36 | API 24 | `0596a9d77502...` | [Notes](CHANGELOG.md#010-alpha7) |
 | **v0.1.0-alpha.6** | 2026-11-24 | Alpha | [`v0.1.0-alpha.6`](https://github.com/Omkar-git-hub/offlink-releases/releases/tag/v0.1.0-alpha.6) | API 36 | API 24 | `baf6a0db6374...` | [Notes](CHANGELOG.md#010-alpha6) |
