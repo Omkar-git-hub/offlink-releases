@@ -1,16 +1,16 @@
 {
   "latestRelease": {
-    "version": "0.1.0-alpha.12",
-    "versionCode": 12,
-    "tag": "v0.1.0-alpha.12",
+    "version": "0.1.0-alpha.13",
+    "versionCode": 13,
+    "tag": "v0.1.0-alpha.13",
     "releaseDate": "2026-12-20",
     "channel": "alpha",
     "preRelease": true,
-    "apkFileName": "Offlink-0.1.0-alpha.12.apk",
+    "apkFileName": "Offlink-0.1.0-alpha.13.apk",
     "stableApkFileName": "Offlink.apk",
-    "fileSize": 60528645,
-    "sha256": "2356bffefec54ad386b5dc6dc3c6aa155ff2f8c1bb053f5d648d8a8e8144cde1",
-    "downloadUrl": "https://github.com/Omkar-git-hub/offlink-releases/releases/download/v0.1.0-alpha.12/Offlink-0.1.0-alpha.12.apk",
+    "fileSize": 60528649,
+    "sha256": "171a97a22fbb9ccd564cd2bc7b17c39d387981fc4103ed943fbd20903579999f",
+    "downloadUrl": "https://github.com/Omkar-git-hub/offlink-releases/releases/download/v0.1.0-alpha.13/Offlink-0.1.0-alpha.13.apk",
     "stableDownloadUrl": "https://github.com/Omkar-git-hub/offlink-releases/releases/latest/download/Offlink.apk",
     "signingCertificate": {
       "type": "Android Production Keystore",
